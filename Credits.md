@@ -2,8 +2,11 @@
 
 Project created by:
 
-Walied Mohamed
+Walied Mohamed  
+Student – Mobile App Development (AI Program)
 
-Student in Mobile App Web Development (AI Program).
+Thanks to open-source communities and AI research groups for inspiring this project.
 
-Thanks to open source communities and AI developers for inspiration.
+---
+
+⬅️ [Contributing](Contributing) | 🏠 [Home](Home)
