@@ -1,19 +1,19 @@
 # Installation
 
-Follow these steps to install the project.
+Follow the steps below to install the project locally.
 
-## Step 1
+## Clone the Repository
 
-Clone the repository:
+Open your terminal and run:
 
-git clone https://github.com/Albassiry/walied_vcc_3.git
+git clone https://github.com/yourusername/walied_vcc_3.git
 
-## Step 2
-
-Open the project folder:
+## Go to the Project Folder
 
 cd walied_vcc_3
 
-## Step 3
+Now the project is ready to use.
 
-Open the project using your preferred code editor.
+---
+
+⬅️ [Description](Description) | ➡️ [Usage](Usage)
