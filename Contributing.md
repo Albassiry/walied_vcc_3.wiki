@@ -1,11 +1,17 @@
 # Contributing
 
-Contributions are welcome.
+Contributions are welcome!
 
-To contribute to this project:
+To contribute:
 
 1. Fork the repository
 2. Create a new branch
 3. Make improvements
-4. Commit the changes
-5. Submit a pull request
+4. Commit your changes
+5. Submit a Pull Request
+
+Collaboration helps improve the project.
+
+---
+
+⬅️ [Usage](Usage) | ➡️ [Credits](Credits)
